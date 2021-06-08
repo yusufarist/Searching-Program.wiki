@@ -3,7 +3,7 @@ Some of the main lines of the program are references from
 
 For example is the following line:
 
-```
+```python
 def breadth_first_search(self, asal, tujuan):
     found, fringe, visited, sumber = False, deque([asal]), set([asal]), {asal: None}
 
